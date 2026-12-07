@@ -1,3 +1,5 @@
+Code might execute for long time in-case of pagination so add constraint or limit for pagiation related OUTPUTS
+
 # Simple API Connector
 
 A minimal connector that pulls data from a paginated REST API and saves it to a file.
